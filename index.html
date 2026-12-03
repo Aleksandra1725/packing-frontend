@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Сборы в поездку</title>
+  </head>
+  <body>
+    <main>
+      <h1>Сборы в поездку</h1>
+      <p>Добавляй вещи и отмечай то, что уже упаковано.</p>
+
+      <form id="server-form">
+        <label for="server">Адрес сервера</label>
+        <div class="row">
+          <input id="server" placeholder="http://127.0.0.1:8766" required />
+          <button>Подключиться</button>
+        </div>
+      </form>
+
+      <p id="message" role="status" aria-live="polite"></p>
+
+      <section id="packing" hidden>
+        <form id="item-form">
+          <label for="title">Новая вещь</label>
+          <div class="row">
+            <input
+              id="title"
+              placeholder="Например, паспорт"
+              maxlength="120"
+              required
+            />
+            <button>Добавить</button>
+          </div>
+        </form>
+
+        <div class="row summary">
+          <p id="counter"></p>
+          <button id="refresh" type="button">Обновить</button>
+        </div>
+
+        <ul id="items"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
