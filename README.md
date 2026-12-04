@@ -23,17 +23,15 @@ docker pull ghcr.io/aleksandra1725/packing-api:latest
 
 Создать и запустить контейнер:
 
-```powershell
-docker run -d --name packing-api-lab7 -p 127.0.0.1:8766:8080 -v packing-lab7-data:/data ghcr.io/aleksandra1725/packing-api:latest
-```
+docker run -d --name packing-api-lab7 -p 127.0.0.1:8767:8080 -v packing-lab7-data:/data ghcr.io/aleksandra1725/packing-api:latest
 
-Порт 8766 должен быть свободен. Если на нём уже работает сервер
+Порт 8767 должен быть свободен. Если на нём уже работает сервер
 из лабораторной работы №6, можно использовать его без создания нового контейнера.
 
 Откройте сайт и введите адрес сервера:
 
 ```text
-http://127.0.0.1:8766
+http://127.0.0.1:8767
 ```
 
 Нажмите «Подключиться».
